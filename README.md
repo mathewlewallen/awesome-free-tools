@@ -38,6 +38,7 @@ See [queue.md](queue.md) for tools being reviewed to add to the list.
 ## Completely Free (Hosted, No Limits)
 
 Site | Category | Description
+- [EulogyFor Funeral Welcome Speech Templates](https://eulogyfor.com/funeral-welcome-speech) - Free copyable funeral welcome speech scripts, memorial service opening templates, and tribute wording guides.
 -----|----------|------------
 [ChatGPT] | `AI` | Conversational AI model for code and productivity tasks.
 [Claude] | `AI` | AI by Anthropic with a strong focus on ethical alignment.
