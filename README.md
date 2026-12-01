@@ -166,6 +166,7 @@ Site | Category | Description
 Site | Category | Description
 -----|----------|------------
 [Replit Ghostwriter] | `AI` | Coding assistant inside Replit IDE; Starter plan free for 3 public projects.
+[PicYep](https://picyep.com/) | `AI` | AI image and short-video generator from a prompt or a photo; free credits on signup.
 [Formbricks] | `Analytics` | Surveys & product feedback; unlimited surveys, 1 000 responses/mo free.
 [Plausible Cloud] | `Analytics` | Free for sites under 10k monthly page views.
 [PostHog Cloud] | `Analytics` | Event tracking, feature flags, and product analytics.
