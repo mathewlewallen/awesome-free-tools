@@ -105,6 +105,7 @@ Site                | Category     | Description
 [Mailtolink.me] | `Utilities` | Generate custom mailto: links with pre-filled fields.
 [Responsively App] | `DevTools` | Browser to test websites across multiple viewports simultaneously.
 [Snapdrop] | `Utilities` | Browser-based AirDrop alternative for local file transfers.
+[CostSegSheet CLI] | `Utilities` | Zero-dependency offline Node.js CLI & ESM library for IRS MACRS cost segregation and Form 3115 calculations.
 [Runno Playground] | `Playground` | Runs C, Python, Ruby, Lua, etc. in-browser via WebAssembly.
 [Turborepo] | `Tooling` | High-performance build system for JS/TS monorepos.
 [Monaspace Fonts] | `Design` | Distinctive family of monospaced fonts by GitHub.
@@ -296,3 +297,4 @@ Site               | Category     | Description
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
 [imgtools]: https://imgtools.davrapps.dev
+[costsegsheet cli]: https://github.com/hanzili/irs-cost-segregation-macrs-form3115-cli
