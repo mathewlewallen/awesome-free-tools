@@ -188,6 +188,7 @@ Site | Category | Description
 [Vercel Analytics] | `Performance` | Track real-user metrics like TTFB, CLS, and LCP.
 [SimpleLogin] | `Privacy` | Create up to 15 email aliases to hide your real address.
 [Crisp Chat] | `Support` | Free live chat widget with a shared inbox.
+[Agent Desk] | `API` | Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law.
 
 
 ---
@@ -336,6 +337,7 @@ Site | Category | Description
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
 [imgtools]: https://imgtools.davrapps.dev
+[agent desk]: https://yellowstake.com/tools/agent-desk
 
 ---
 
