@@ -149,7 +149,9 @@ Site | Category | Description
 [OpenUI] | `UI Kit` | Community spec & resources for accessible custom elements.
 [Tails] | `UI Kit` | Library of modern Tailwind CSS components and templates.
 [Documenso] | `Utilities` | Open-source digital document-signing platform.
+[HeicJet] | `Utilities` | Browser-based HEIC/HEIF to JPG, PNG, or PDF converter; runs locally with no signup or watermark.
 [Mailtolink.me] | `Utilities` | Generate custom mailto: links with pre-filled fields.
+[MyWiFiQR] | `Utilities` | Free static QR code generator for WiFi, links, vCards, and menus with PNG/SVG export.
 [SmallDev.tools] | `Utilities` | Online formatters, validators, and developer helpers—no signup.
 [Snapdrop] | `Utilities` | Browser-based AirDrop alternative for local file transfers.
 [AWS CodeCommit] | `Version Control` | Private Git hosting from Amazon Web Services.
@@ -311,6 +313,8 @@ Site | Category | Description
 [web monetization]: https://github.com/thomasbnt/awesome-web-monetization#readme
 [open source supporters]: https://github.com/zachflower/awesome-open-source-supporters#readme
 [zerokit.dev]: https://zerokit.dev
+[heicjet]: https://heicjet.com/
+[mywifiqr]: https://mywifiqr.com/
 
 <!-- Generous Free Tier -->
 [auth0]: https://auth0.com/
