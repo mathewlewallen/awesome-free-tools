@@ -188,6 +188,7 @@ Site | Category | Description
 [Vercel Analytics] | `Performance` | Track real-user metrics like TTFB, CLS, and LCP.
 [SimpleLogin] | `Privacy` | Create up to 15 email aliases to hide your real address.
 [Crisp Chat] | `Support` | Free live chat widget with a shared inbox.
+[IncoDesk MCP] | `API` | Local-first trade compliance desktop app and public Streamable HTTP MCP server for WCO HS6, Incoterms 2020, and US MPF/HMF calculations.
 
 
 ---
@@ -336,6 +337,7 @@ Site | Category | Description
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
 [imgtools]: https://imgtools.davrapps.dev
+[incodesk mcp]: https://incodesk.com
 
 ---
 
