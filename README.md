@@ -160,6 +160,8 @@ Site | Category | Description
 
 
 ---
+[Selfirm Statement Converter] | `Finance` | Free, no sign-up converter that turns bank, credit card and payment platform statements (PDF, scans, CSV, OFX/QFX/QBO) into clean Excel workbooks.
+[Selfirm Platform Fee Calculator] | `Finance` | Free browser-only calculator comparing Stripe, PayPal, Paddle, Lemon Squeezy and Shopify Payments fees and net payouts.
 
 ## Free with Generous Tier
 
@@ -411,4 +413,5 @@ Badges are a free easy way to enhance README.md files and attract contributors. 
 - [@A-4-Atom](https://github.com/A-4-Atom) - Maintainer.
 
 [↑ Back to Top](#top)
-
+[Selfirm Statement Converter]: https://www.selfirm.com/tools/statement-converter/
+[Selfirm Platform Fee Calculator]: https://www.selfirm.com/tools/platform-fee-calculator/
