@@ -157,6 +157,9 @@ Site | Category | Description
 [BitBucket] | `Version Control` | Git solution from Atlassian, integrates with Jira and Trello.
 [GitHub] | `Version Control` | Code hosting platform with collaboration, CI/CD, and issue tracking.
 [GitLab] | `Version Control` | Full DevOps lifecycle tool, Git hosting and pipelines.
+[phil.on PDF Compressor](https://philon.site/free-tools/compress-pdf) | `PDF` | qpdf lossless packing plus selective image recompression; text stays searchable, runs in the browser.
+[phil.on Image Compressor](https://philon.site/free-tools/image-compress) | `Image` | Batch JPEG/PNG/WebP compression with MozJPEG and libwebp, up to 50 files, no upload.
+[phil.on JSON Formatter](https://philon.site/free-tools/json-formatter) | `Dev` | Format or minify JSON locally with configurable indentation.
 
 
 ---
