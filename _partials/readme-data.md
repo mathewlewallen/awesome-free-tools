@@ -149,6 +149,7 @@ Site               | Category     | Description
 [ImgTools] | `Image` | Free online image tools: compress, resize, crop, convert, watermark, and background removal.
 [StackBlitz] | `Development` | Browser IDE; unlimited public projects & repos on free plan.
 [Formbricks] | `Analytics` | Surveys & product feedback; unlimited surveys, 1 000 responses/mo free.
+[FrameSprite] | `Design` | Free browser 2D Sprite Sheet Slicer/Packer and Tilemap Builder, plus 30 free AI sprite generation credits.
 
 ---
 
@@ -296,3 +297,5 @@ Site               | Category     | Description
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
 [imgtools]: https://imgtools.davrapps.dev
+
+[framesprite]: https://www.framesprite.com/tools/sprite-sheet
