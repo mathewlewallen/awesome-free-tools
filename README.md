@@ -160,6 +160,7 @@ Site | Category | Description
 [phil.on PDF Compressor](https://philon.site/free-tools/compress-pdf) | `PDF` | qpdf lossless packing plus selective image recompression; text stays searchable, runs in the browser.
 [phil.on Image Compressor](https://philon.site/free-tools/image-compress) | `Image` | Batch JPEG/PNG/WebP compression with MozJPEG and libwebp, up to 50 files, no upload.
 [phil.on JSON Formatter](https://philon.site/free-tools/json-formatter) | `Dev` | Format or minify JSON locally with configurable indentation.
+[phil.on Audiogram Studio](https://philon.site/free-tools/audiogram-studio) | `Audio` | Podcast clip to 1:1/9:16/16:9 audiogram video with live waveform and cover art, no watermark, browser-only.
 
 
 ---
