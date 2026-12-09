@@ -296,4 +296,6 @@ Site               | Category     | Description
 [stackblitz]: https://stackblitz.com
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
-[imgtools]: https://imgtools.davrapps.dev[framesprite]: https://www.framesprite.com/tools/sprite-sheet
+[imgtools]: https://imgtools.davrapps.dev
+
+[framesprite]: https://www.framesprite.com/tools/sprite-sheet
