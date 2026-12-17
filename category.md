@@ -220,6 +220,7 @@ Tool | Description | Pricing Tier
 [Netlify] | Serverless web deployment with CI/CD, functions, and forms. | Completely Free (Hosted, No Limits)
 [Surge] | Static site publishing for frontend devs via CLI. | Completely Free (Hosted, No Limits)
 [Vercel] | Zero-config frontend deployment with CDN and preview URLs. | Completely Free (Hosted, No Limits)
+[AnyShare] | Turns any file, folder or .zip into a shareable page; free plan, links last 30 days with a free account. | Free with Generous Tier
 
 ## IDE
 
@@ -601,3 +602,4 @@ Badges are a free easy way to enhance README.md files and attract contributors. 
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
 [imgtools]: https://imgtools.davrapps.dev
+[anyshare]: https://anyshare.ai
