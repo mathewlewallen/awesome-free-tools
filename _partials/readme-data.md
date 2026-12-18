@@ -98,6 +98,7 @@ Site                | Category     | Description
 [Snippet Generator] | `DevTools` | Generate styled code-snippet images for sharing.
 [FreeCodeCamp] | `Education` | Full coding curriculum with certifications and projects.
 [Sourcegraph Cody] | `AI` | AI assistant for code navigation and refactoring (VS Code & CLI).
+[TapPrompts] | `AI` | Free searchable AI prompt library with copy-ready templates for ChatGPT, Claude, Gemini, and Midjourney (no sign-up).
 [Carbon] | `Design` | Convert code snippets to share-ready images.
 [Astro] | `Development` | Static-site framework that ships zero JS by default.
 [OpenUI] | `UI Kit` | Community spec & resources for accessible custom elements.
@@ -249,6 +250,7 @@ Site               | Category     | Description
 [snippet generator]: https://snippet-generator.app
 [freecodecamp]: https://www.freecodecamp.org
 [sourcegraph cody]: https://sourcegraph.com/cody
+[tapprompts]: https://www.tapprompts.com/
 [carbon]: https://carbon.now.sh
 [astro]: https://astro.build
 [openui]: https://openui.org
