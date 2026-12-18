@@ -2,6 +2,7 @@
 
 Site                | Category     | Description
 ------------------- | ------------ | ------------------------------------------
+[AI Tool Roster]    | `AI` | Independent AI tools directory with side-by-side pricing, benchmarks, and workflow comparisons (no sign-up).
 [ChatGPT]           | `AI` | Conversational AI model for code and productivity tasks.
 [Google Gemini]     | `AI` | Multimodal AI platform from Google for writing, coding, and image tasks.
 [DeepSeek]          | `AI` | AI-powered search and assistant.
@@ -159,6 +160,7 @@ Site               | Category     | Description
 [turborepo cache]: https://turbo.build/repo/docs/core-concepts/remote-caching
 [calendly embed]: https://help.calendly.com/hc/en-us/articles/223147027-Embed-options-overview
 [slack github action]: https://github.com/marketplace/actions/slack-notify
+[ai tool roster]: https://www.aitoolroster.com/
 [chatgpt]: https://chatgpt.com
 [google gemini]: https://gemini.google.com
 [deepseek]: https://www.deepseek.com
