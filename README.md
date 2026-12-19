@@ -192,7 +192,8 @@ Site | Category | Description
 
 ---
 
-<!-- Completely Free -->
+<!-- Completely Free -->[PitchShiftLab] | `Audio` | Browser-local WebAssembly pitch, key, 432 Hz & BPM changer with WAV/MP3 export.
+
 [dependabot]: https://github.com/dependabot
 [codeql]: https://github.com/github/codeql-action
 [socket.dev]: https://socket.dev
@@ -336,6 +337,7 @@ Site | Category | Description
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
 [imgtools]: https://imgtools.davrapps.dev
+[PitchShiftLab]: https://pitchshiftlab.com/
 
 ---
 
