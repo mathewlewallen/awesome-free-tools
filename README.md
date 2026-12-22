@@ -36,6 +36,7 @@ See [queue.md](queue.md) for tools being reviewed to add to the list.
 
 
 ## Completely Free (Hosted, No Limits)
+- [BackgroundRemover.dev](https://backgroundremover.dev) - Free browser-based AI image background remover with instant transparent PNG downloads and no signup required.
 
 Site | Category | Description
 -----|----------|------------
