@@ -120,6 +120,8 @@ Site                | Category     | Description
 [Web Monetization] | `Miscellaneous` | A free open web standard service that allows you to send money directly in your browser.
 [Open Source Supporters] | `Miscellaneous` | Companies that offer their tools and services for free to open source projects.
 [ZeroKit.dev] | `DevTools` | 117 free browser-based developer tools including JSON formatter, regex tester, and DNS lookup.
+[Food Cost Calculator] | `Productivity` | Browser-based recipe plate cost, butcher yield, and cocktail pour-cost calculator with no signup required.
+[Đúng Chưa? Tone Chart] | `Education` | Interactive Vietnamese tone marks and diacritics audio chart comparing Hanoi 6-tone and Saigon 5-tone minimal pairs.
 ---
 
 ## Free with Generous Tier
@@ -296,3 +298,6 @@ Site               | Category     | Description
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
 [imgtools]: https://imgtools.davrapps.dev
+
+[food cost calculator]: https://food-cost-calculator.com
+[đúng chưa? tone chart]: https://dungchua.app/vietnamese-tones/tone-marks-and-diacritics
