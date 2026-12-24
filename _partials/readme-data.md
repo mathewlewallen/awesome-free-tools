@@ -149,6 +149,7 @@ Site               | Category     | Description
 [ImgTools] | `Image` | Free online image tools: compress, resize, crop, convert, watermark, and background removal.
 [StackBlitz] | `Development` | Browser IDE; unlimited public projects & repos on free plan.
 [Formbricks] | `Analytics` | Surveys & product feedback; unlimited surveys, 1 000 responses/mo free.
+[DevBench] | `DevTools` | Free developer utilities; formatting and conversion tools run locally in the browser (JSON, regex, encoders, and more).
 
 ---
 
@@ -223,6 +224,7 @@ Site               | Category     | Description
 [code climate]: https://codeclimate.com
 [httpmaster]: https://www.httpmaster.net/
 [devdocs]: https://devdocs.io
+[devbench]: https://www.devbench.co.in
 [coolify status]: https://github.com/coollabsio/status
 [haikei]: https://haikei.app
 [jigsawmake]: https://jigsawmake.com
