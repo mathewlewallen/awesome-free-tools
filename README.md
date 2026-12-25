@@ -150,6 +150,7 @@ Site | Category | Description
 [Tails] | `UI Kit` | Library of modern Tailwind CSS components and templates.
 [Documenso] | `Utilities` | Open-source digital document-signing platform.
 [Mailtolink.me] | `Utilities` | Generate custom mailto: links with pre-filled fields.
+[NoSub] | `Utilities` | Free no-signup browser player for available Twitch & Kick VODs and clips with synced replay chat, plus VOD checker and M3U8 inspector.
 [SmallDev.tools] | `Utilities` | Online formatters, validators, and developer helpers—no signup.
 [Snapdrop] | `Utilities` | Browser-based AirDrop alternative for local file transfers.
 [AWS CodeCommit] | `Version Control` | Private Git hosting from Amazon Web Services.
@@ -296,6 +297,7 @@ Site | Category | Description
 [mailtolink.me]: https://mailtolink.me
 [responsively app]: https://responsively.appsimultaneously.app
 [snapdrop]: https://snapdrop.net
+[nosub]: https://nosubapp.com/
 [runno playground]: https://play.runno.dev
 [turborepo]: https://turbo.build/repo
 [monaspace fonts]: https://monaspace.githubnext.com
