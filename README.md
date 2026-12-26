@@ -160,6 +160,7 @@ Site | Category | Description
 
 
 ---
+[Seeli 3D Model to Video] | `Design` | 100% browser-local GLB/OBJ/STL to 360° turntable MP4 converter (zero upload, no login, no watermark).
 
 ## Free with Generous Tier
 
@@ -412,3 +413,4 @@ Badges are a free easy way to enhance README.md files and attract contributors. 
 
 [↑ Back to Top](#top)
 
+[Seeli 3D Model to Video]: https://seeli.ai/tools/3d-model-to-video
