@@ -53,6 +53,7 @@ Site | Category | Description
 [Hoppscotch] | `API` | Open-source API client for REST, GraphQL and WebSocket testing.
 [OpenAPI.Tools] | `API` | Directory of free tools for designing and testing OpenAPI specs.
 [Public APIs] | `API` | Searchable index of free public APIs with examples.
+[Shuka Planet] | `API` | Free public JSON API of daily AI subscription prices (Plus, Claude, Gemini) with no key or signup; operator-submitted, site also sells its own subscriptions labeled separately.
 [AWS Free Tier] | `Cloud` | Cloud services with always-free and trial tiers.
 [Google Cloud Free Tier] | `Cloud` | GCP services with free-tier access and generous trial. Look into the $$$ extras.
 [Microsoft Azure Free Tier] | `Cloud` | Microsoft cloud services with free quotas and credits. Look into the $$$ credit and extras.
@@ -285,6 +286,7 @@ Site | Category | Description
 [public apis]: https://public-apis.io
 [openpeeps]: https://www.openpeeps.com
 [hoppscotch]: https://hoppscotch.io
+[shuka planet]: https://shukaplanet.com
 [tana packer]: https://github.com/tanapacker/tana-packer
 [snippet generator]: https://snippet-generator.app
 [freecodecamp]: https://www.freecodecamp.org
