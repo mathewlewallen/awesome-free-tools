@@ -1,5 +1,6 @@
 # Awesome Free Tools [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, and CI release validation (MIT).
 [<img src="_partials/logo.svg" align="right" width="100">](https://github.com/mathewlewallen/awesome-free-tools)
 
 > A curated list of free tools that are developer-friendly and easy to integrate to any application.
