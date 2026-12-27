@@ -53,6 +53,7 @@ Site | Category | Description
 [Hoppscotch] | `API` | Open-source API client for REST, GraphQL and WebSocket testing.
 [OpenAPI.Tools] | `API` | Directory of free tools for designing and testing OpenAPI specs.
 [Public APIs] | `API` | Searchable index of free public APIs with examples.
+[Subwoofer Bass Simulator] | `Audio` | Free browser-native 20Hz-200Hz bass frequency generator, logarithmic sweep tester, and vibrating speaker cone visualizer with built-in dynamics limiter.
 [AWS Free Tier] | `Cloud` | Cloud services with always-free and trial tiers.
 [Google Cloud Free Tier] | `Cloud` | GCP services with free-tier access and generous trial. Look into the $$$ extras.
 [Microsoft Azure Free Tier] | `Cloud` | Microsoft cloud services with free quotas and credits. Look into the $$$ credit and extras.
@@ -283,6 +284,7 @@ Site | Category | Description
 [neobrutalism components]: https://neobrutalism-components.vercel.app
 [documenso]: https://documenso.com
 [public apis]: https://public-apis.io
+[Subwoofer Bass Simulator]: https://subwooferbasssimulator.com/
 [openpeeps]: https://www.openpeeps.com
 [hoppscotch]: https://hoppscotch.io
 [tana packer]: https://github.com/tanapacker/tana-packer
