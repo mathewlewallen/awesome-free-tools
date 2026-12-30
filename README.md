@@ -157,6 +157,7 @@ Site | Category | Description
 [BitBucket] | `Version Control` | Git solution from Atlassian, integrates with Jira and Trello.
 [GitHub] | `Version Control` | Code hosting platform with collaboration, CI/CD, and issue tracking.
 [GitLab] | `Version Control` | Full DevOps lifecycle tool, Git hosting and pipelines.
+[ChargebackDesk] | `Billing` | Free Stripe dispute evidence builder and Visa/Mastercard/Amex/Stripe reason-code library.
 
 
 ---
@@ -323,6 +324,7 @@ Site | Category | Description
 [mailersend]: https://mailersend.com
 [crisp chat]: https://crisp.chat
 [stripe]: https://stripe.com
+[chargebackdesk]: https://thechargebackdesk.com/builder
 [lemonsqueezy]: https://lemonsqueezy.com
 [plausible cloud]: https://plausible.io
 [replit ghostwriter]: https://replit.com
