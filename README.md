@@ -188,6 +188,8 @@ Site | Category | Description
 [Vercel Analytics] | `Performance` | Track real-user metrics like TTFB, CLS, and LCP.
 [SimpleLogin] | `Privacy` | Create up to 15 email aliases to hide your real address.
 [Crisp Chat] | `Support` | Free live chat widget with a shared inbox.
+[Amazon VAT Invoice Auditor] | `Billing` | Local-first EU/UK VAT invoice gap detector, Chrome extension, and 79-asset CLI audit kit.
+[Coupang Tax Reconciler] | `Billing` | Local-first South Korea Coupang settlement and Hometax VAT reconciler with 79-asset CLI kit.
 
 
 ---
@@ -336,6 +338,8 @@ Site | Category | Description
 [formbricks]: https://formbricks.com
 [devtools]: https://devtools.davrapps.dev
 [imgtools]: https://imgtools.davrapps.dev
+[amazon vat invoice auditor]: https://amazon-vat.metamirror.club/
+[coupang tax reconciler]: https://coupang.metamirror.club/
 
 ---
 
