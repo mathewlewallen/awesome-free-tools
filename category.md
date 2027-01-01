@@ -175,6 +175,7 @@ Tool | Description | Pricing Tier
 
 Tool | Description | Pricing Tier
 ---- | ----------- | -------------
+[FreeKitHub] | 81 free browser-local developer, data, text, color, image, and PDF utilities in 18 languages—no signup or file upload. | Completely Free (Hosted, No Limits)
 [Klotho] | CLI that converts application code into cloud infrastructure. | Completely Free (Hosted, No Limits)
 [Responsively App] | Browser to test websites across multiple viewports simultaneously. | Completely Free (Hosted, No Limits)
 [Snippet Generator] | Generate styled code-snippet images for sharing. | Completely Free (Hosted, No Limits)
@@ -578,6 +579,7 @@ Badges are a free easy way to enhance README.md files and attract contributors. 
 [web monetization]: https://github.com/thomasbnt/awesome-web-monetization#readme
 [open source supporters]: https://github.com/zachflower/awesome-open-source-supporters#readme
 [zerokit.dev]: https://zerokit.dev
+[freekithub]: https://freekithub.com/
 [auth0]: https://auth0.com/
 [vercel analytics]: https://vercel.com/docs/analytics
 [highlight.io]: https://highlight.io
