@@ -338,6 +338,7 @@ Site | Category | Description
 [imgtools]: https://imgtools.davrapps.dev
 
 ---
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with RSS and 2-way GitHub/Linear/Jira sync (free tier + free Business for 500+ star OSS).
 
 ## Project Badges
 
