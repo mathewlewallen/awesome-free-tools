@@ -160,6 +160,7 @@ Site | Category | Description
 
 
 ---
+| [WOBverse](https://wobverse.com/en/) | `Design` | Free browser photo editor and animator with on-device processing, cutout, retouch, LUTs and video/GIF export; no sign-up. |
 
 ## Free with Generous Tier
 
